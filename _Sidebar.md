@@ -1,7 +1,7 @@
 # Project Description 
 - [[Project Description]]
 
-## RX1 [First phase, RX1 (Workspace Setup, Phase Shifter and VGA SPI comms)]
+## 1. RX1 
 - [[First phase, RX1 (Workspace Setup, Phase Shifter and VGA SPI comms)]]
 
 ## RX4
