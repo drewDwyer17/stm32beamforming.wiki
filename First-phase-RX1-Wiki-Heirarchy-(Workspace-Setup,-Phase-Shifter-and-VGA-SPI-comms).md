@@ -6,6 +6,7 @@
 - build libopencm3 
 - build app binaries 
 
+
 Outcomes. Linker .ld, .elf/.bin, successful compilaiton 
 
 2. Setting up debug shell 
