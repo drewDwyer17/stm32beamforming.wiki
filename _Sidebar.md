@@ -1,4 +1,4 @@
-# Navigation
+# Project Description 
 - [[Project Description]]
 
 ## Phase 1
